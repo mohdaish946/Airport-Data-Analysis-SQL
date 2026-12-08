@@ -8,11 +8,11 @@ This project analyzes airline and airport data using SQL Server.
 
 - 01_Table_Creation.sql
 - 02_Data_Insertion.sql
-- 03_SQL_Analysis.sql
-- 04_Busiest_Airport.sql
-- 05_City_Pop_Insert.sql
-- 06_Pop_vs_Traffic.sql
-- 07_Views_Stored_Procedures.sql
+- 03_Population_Load.sql
+- 04_Metric_Definitions_And_Base_View.sql
+- 05_SQL_Analysis.sql
+- 06_City_Population_Analysis.sql
+- 07_Population_vs_Air_Traffic.sql
 
 ## Skills Used
 
